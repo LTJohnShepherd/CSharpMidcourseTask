@@ -1,0 +1,8 @@
+C:\Users\Gliko\Desktop\2023\סמסטר ב 2023\FS-UI-.NET\Ariel.CSharp.DP.02\Ariel.CSharp.DP.02\bin\Debug\Ariel.CSharp.DP.02.exe.config
+C:\Users\Gliko\Desktop\2023\סמסטר ב 2023\FS-UI-.NET\Ariel.CSharp.DP.02\Ariel.CSharp.DP.02\bin\Debug\Ariel.CSharp.DP.02.exe
+C:\Users\Gliko\Desktop\2023\סמסטר ב 2023\FS-UI-.NET\Ariel.CSharp.DP.02\Ariel.CSharp.DP.02\bin\Debug\Ariel.CSharp.DP.02.pdb
+C:\Users\Gliko\Desktop\2023\סמסטר ב 2023\FS-UI-.NET\Ariel.CSharp.DP.02\Ariel.CSharp.DP.02\obj\Debug\Ariel.CSharp.DP.02.csproj.AssemblyReference.cache
+C:\Users\Gliko\Desktop\2023\סמסטר ב 2023\FS-UI-.NET\Ariel.CSharp.DP.02\Ariel.CSharp.DP.02\obj\Debug\Ariel.CSharp.DP.02.csproj.SuggestedBindingRedirects.cache
+C:\Users\Gliko\Desktop\2023\סמסטר ב 2023\FS-UI-.NET\Ariel.CSharp.DP.02\Ariel.CSharp.DP.02\obj\Debug\Ariel.CSharp.DP.02.csproj.CoreCompileInputs.cache
+C:\Users\Gliko\Desktop\2023\סמסטר ב 2023\FS-UI-.NET\Ariel.CSharp.DP.02\Ariel.CSharp.DP.02\obj\Debug\Ariel.CSharp.DP.02.exe
+C:\Users\Gliko\Desktop\2023\סמסטר ב 2023\FS-UI-.NET\Ariel.CSharp.DP.02\Ariel.CSharp.DP.02\obj\Debug\Ariel.CSharp.DP.02.pdb
